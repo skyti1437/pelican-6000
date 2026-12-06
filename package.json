@@ -1,0 +1,28 @@
+{
+  "name": "pelican-six-millennia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "一只鹈鹕骑过六千年与二十种画风 · A pelican cycles through six millennia of art",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node tools/build5.mjs",
+    "audio": "node tools/audio4.mjs && node tools/meter4.mjs",
+    "render": "npm run audio && npm run build && node tools/render5.mjs",
+    "proof": "node tools/proof5.mjs",
+    "check": "node tools/check3d.mjs --final && node tools/check4.mjs --final",
+    "live": "node tools/live4.mjs --coin --final && node tools/live4.mjs --quick --final && node tools/live4.mjs --final",
+    "verify": "node tools/verify4.mjs --final && node tools/cues5.mjs && node tools/filmcheck5.mjs",
+    "cover": "node tools/cover.mjs",
+    "brushes": "node tools/plate.mjs && node tools/ink-plate.mjs"
+  },
+  "dependencies": {
+    "p5": "2.3.4",
+    "p5.brush": "3.0.0",
+    "puppeteer-core": "24.43.1",
+    "esbuild": "0.25.12"
+  },
+  "license": "MIT"
+}
